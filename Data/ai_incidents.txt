@@ -1,0 +1,14 @@
+% Recorded AI incidents per year, 2016-2025.
+% MIT AI Risk Repository incident tracker, read from the published chart; see README.txt.
+% column 1: year
+% column 2: recorded incidents per year
+2016 42
+2017 50
+2018 47
+2019 45
+2020 92
+2021 80
+2022 107
+2023 176
+2024 302
+2025 452

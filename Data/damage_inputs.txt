@@ -1,0 +1,11 @@
+% Inputs for converting cumulative output into life-years lost (damage bill).
+% See README.txt for sources and for how each number enters.
+% column 1: case (1 lead in gasoline, 2 asbestos, 3 tobacco)
+% column 2: attributable deaths per year, United States (NaN where not used)
+% column 3: life-years lost per death (NaN where not used)
+% column 4: life-years lost per year (NaN where computed as column 2 times column 3)
+% column 5: reference output per year that the attributable deaths are set against
+%           (lead: kt Pb/yr; asbestos: kt/yr; tobacco: cigarettes/yr)
+1 412000 12 NaN 234
+2  39275 14 NaN 360
+3    NaN NaN 5.6e6 440e9

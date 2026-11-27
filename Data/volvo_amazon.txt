@@ -1,0 +1,18 @@
+% Volvo Amazon production by model year, P120, P130 and P220 combined.
+% Volvo Owners Club, https://volvoclub.org.uk/background_amazon.shtml
+% column 1: model year (not calendar year)
+% column 2: production, thousands of vehicles per model year
+1957 5.184
+1958 9.815
+1959 18.000
+1960 21.400
+1961 29.900
+1962 40.398
+1963 63.575
+1964 80.675
+1965 98.650
+1966 119.000
+1967 89.754
+1968 41.100
+1969 30.421
+1970 19.919

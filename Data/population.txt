@@ -1,0 +1,14 @@
+% Population used to express life-years lost as years of national income.
+% See README.txt for sources.
+% column 1: country (1 United States, 2 Canada)
+% column 2: year
+% column 3: resident population (NaN where not used)
+% column 4: share of the population aged 15 and older (NaN where not used)
+1 1966 196560338 NaN
+1 1972 209896021 NaN
+1 1974 213853928 NaN
+1 2025 341800000 NaN
+2 1972 NaN 0.71447
+2 1973 NaN 0.72237
+2 1974 NaN 0.73027
+2 1975 NaN 0.73797
